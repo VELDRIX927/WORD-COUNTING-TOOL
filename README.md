@@ -11,7 +11,7 @@
 Requires `gcc` or `clang`.
 
 ```bash
-gcc word_counter.c -o word_counter
+gcc word-count-tool.c -o word_counter
 ```
 
 **Run on Windows:**
